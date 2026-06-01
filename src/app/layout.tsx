@@ -90,8 +90,8 @@ export default function RootLayout({
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": "12.839841",
-      "longitude": "77.683072"
+      "latitude": "12.835283507057376",
+      "longitude": "77.6938040826916"
     },
     "url": "https://pawcurepethospital.com",
     "openingHoursSpecification": {

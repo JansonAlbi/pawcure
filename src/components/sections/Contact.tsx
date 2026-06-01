@@ -217,9 +217,9 @@ export default function Contact() {
             transition={{ duration: 0.7 }}
             className="lg:col-span-7 relative h-[380px] lg:h-auto rounded-[36px] overflow-hidden shadow-2xl border border-primary-blue/15 dark:border-primary-blue-dark/10 min-h-[380px] bg-warm-beige-dark/30 dark:bg-dark-card"
           >
-            {/* Embedded Google Map iframe targeting electronic city */}
+            {/* Embedded Google Map iframe targeting correct coordinates */}
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3889.923483980327!2d77.68049707572793!3d12.839840987463554!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae6c68a41285fb%3A0xe5469ec11cc5cfde!2sPawcure%20Pet%20Hospital!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+              src="https://maps.google.com/maps?q=12.835283507057376,77.6938040826916&z=17&output=embed"
               width="100%"
               height="100%"
               style={{ border: 0 }}
@@ -230,10 +230,15 @@ export default function Contact() {
               title="Pawcure Pet Hospital Location Map"
             />
             {/* Compass badge on top right */}
-            <div className="absolute top-4 right-4 glass-panel border-white/10 px-4 py-2 rounded-xl flex items-center gap-1.5 shadow-md bg-warm-beige/90 dark:bg-dark-card/85 text-xs text-primary-blue dark:text-primary-blue-light select-none">
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=12.835283507057376,77.6938040826916"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="absolute top-4 right-4 glass-panel border-white/10 px-4 py-2 rounded-xl flex items-center gap-1.5 shadow-md bg-warm-beige/90 dark:bg-dark-card/85 text-xs text-primary-blue dark:text-primary-blue-light select-none hover:bg-warm-beige dark:hover:bg-dark-card transition-colors cursor-pointer"
+            >
               <ExternalLink className="w-3.5 h-3.5" />
               <span className="font-semibold">Open in Navigation</span>
-            </div>
+            </a>
           </motion.div>
 
         </div>

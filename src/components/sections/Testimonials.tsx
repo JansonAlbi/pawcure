@@ -10,35 +10,31 @@ import { PET_IMAGES } from './assets';
 const testimonials = [
   {
     id: 1,
-    name: 'Emily R.',
-    pet: 'Toby (Golden Retriever)',
-    avatar: PET_IMAGES.avatars.user1,
+    name: 'Janson Albi Scaria',
+    pet: 'Teddy (Labrador Retriever)',
     rating: 5,
-    story: 'When Toby swallowed a chew toy, we were in a complete state of panic. The emergency response at Pawcure was immediate. Within fifteen minutes, they had finished digital X-rays and prepared him for surgery. The veterinary team kept us updated at every stage. Toby is now completely recovered, and we are infinitely grateful for their clinical mastery and emotional comfort.',
+    story: 'The best clinic you could choose for your pets. Dr. Azam and his team did an exceptional job treating and caring for my dogs throughout their recovery. Their professionalism, dedication, and compassion gave me great confidence during a difficult time. I would highly recommend them to every pet parent looking for quality veterinary care.',
   },
   {
     id: 2,
-    name: 'Michael K.',
-    pet: 'Bella (Persian Cat)',
-    avatar: PET_IMAGES.avatars.user2,
+    name: 'Jemsy Maria',
+    pet: 'Jenny (Golden Retriever)',
     rating: 5,
-    story: 'Bella is extremely anxious and aggressive at clinics. The doctors at Pawcure were incredible. They used Fear-Free techniques, dimming the lights and using pheromone sprays. They took their time, let Bella settle, and conducted the vaccination checkup without a single hiss. Seeing this level of patience and empathy is truly refreshing.',
+    story: 'Jenny is extremely anxious and aggressive at clinics. The doctors at Pawcure were incredible. They used Fear-Free techniques, dimming the lights and using pheromone sprays. They took their time, let Jenny settle, and conducted the vaccination checkup without a single hiss. Seeing this level of patience and empathy is truly refreshing.',
   },
   {
     id: 3,
-    name: 'Sophia L.',
-    pet: 'Coco & Peanut (Rabbits)',
-    avatar: PET_IMAGES.avatars.user3,
+    name: 'Adam Ali',
+    pet: 'Cat',
     rating: 5,
-    story: 'Finding a vet in Bengaluru who genuinely understands exotic animals is hard. Pawcure’s diagnostics are state-of-the-art. They diagnosed Coco’s dental issue instantly and set up a therapeutic diet. Their in-house pharmacy is always fully stocked, saving us from searching the city.',
+    story: 'Best place if you are looking for vaccinating your pet cat.',
   },
   {
     id: 4,
-    name: 'David M.',
-    pet: 'Rocky (German Shepherd)',
-    avatar: PET_IMAGES.avatars.user4,
+    name: 'Stephen Prasad',
+    pet: 'Cat',
     rating: 5,
-    story: 'We take Rocky to the Grooming Spa here monthly. The hygiene levels are immaculate, matching luxury human spas. Rocky actually wags his tail when entering. The groomers are gentle, patient, and highly skilled. He comes back looking clean, smelling great, and completely unstressed.',
+    story: 'Dr. Azam responded immediately to our emergency and helped with our little pet.',
   },
 ];
 
@@ -86,7 +82,7 @@ export default function Testimonials() {
       <div className="absolute bottom-1/4 right-0 w-96 h-96 rounded-full bg-primary-blue/5 blur-3xl pointer-events-none" />
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        
+
         {/* Section Header */}
         <div className="text-center mb-16">
           <motion.h2
@@ -111,7 +107,7 @@ export default function Testimonials() {
 
         {/* Carousel Slider */}
         <div className="relative min-h-[380px] flex items-center justify-center">
-          
+
           {/* Navigation Arrows */}
           <button
             onClick={handlePrev}
@@ -143,7 +139,7 @@ export default function Testimonials() {
                 className="w-full"
               >
                 <Card className="relative p-8 md:p-12 border border-primary-blue/10 bg-gradient-to-br from-warm-beige to-warm-beige-dark dark:from-dark-card/90 dark:to-dark-card/60 shadow-xl rounded-[32px]">
-                  
+
                   {/* Quote decoration */}
                   <Quote className="absolute top-6 right-8 w-16 h-16 text-primary-blue/5 dark:text-primary-blue-light/5 rotate-180 shrink-0 pointer-events-none" />
 
@@ -162,13 +158,7 @@ export default function Testimonials() {
                   {/* User Profile */}
                   <div className="flex items-center gap-4 border-t border-primary-blue/10 dark:border-dark-border pt-6">
                     <div className="relative w-12 h-12 rounded-full overflow-hidden border-2 border-primary-blue/20">
-                      <Image
-                        src={testimonials[activeIdx].avatar}
-                        alt={testimonials[activeIdx].name}
-                        fill
-                        sizes="48px"
-                        className="object-cover"
-                      />
+
                     </div>
                     <div className="text-left">
                       <h4 className="font-heading font-bold text-base text-charcoal dark:text-white leading-tight">
@@ -196,11 +186,10 @@ export default function Testimonials() {
                 setDirection(idx > activeIdx ? 1 : -1);
                 setActiveIdx(idx);
               }}
-              className={`h-2.5 rounded-full transition-all duration-300 cursor-pointer focus:outline-none ${
-                activeIdx === idx 
-                  ? 'w-6 bg-primary-blue dark:bg-primary-blue-light' 
+              className={`h-2.5 rounded-full transition-all duration-300 cursor-pointer focus:outline-none ${activeIdx === idx
+                  ? 'w-6 bg-primary-blue dark:bg-primary-blue-light'
                   : 'w-2.5 bg-primary-blue/20 hover:bg-primary-blue/40 dark:bg-primary-blue-dark dark:hover:bg-primary-blue-dark'
-              }`}
+                }`}
               aria-label={`Go to slide ${idx + 1}`}
             />
           ))}
