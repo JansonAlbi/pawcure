@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-blue: #246173;
+  --color-primary-blue-dark: #1b4957;
+  --color-primary-blue-light: #3d8ba2;
+  --color-vet-blue: #132c38;
+  --color-vet-blue-light: #327189;
+  --color-accent-orange: #e77f2a;
+  --color-accent-orange-light: #fdf0e4;
+  --color-warm-beige: #f9f8f3;
+  --color-warm-beige-dark: #f0eee5;
+  --color-charcoal: #1f2e3d;
+  --color-charcoal-light: #526375;
+  --color-dark-bg: #09171d;
+  --color-dark-card: #0e222b;
+  --color-dark-border: rgba(36, 97, 115, 0.2);
+  
+  --font-heading: "Outfit", sans-serif;
+  --font-body: "Plus Jakarta Sans", sans-serif;
+}
+
+:root {
+  --background: #f9f8f3;
+  --foreground: #132c38;
+  --card-bg: rgba(249, 248, 243, 0.93);
+  --card-border: rgba(36, 97, 115, 0.12);
+  --glow-color: rgba(231, 127, 42, 0.18);
+  scroll-behavior: smooth;
+}
+
+.dark {
+  --background: #09171d;
+  --foreground: #f9f8f3;
+  --card-bg: rgba(14, 34, 43, 0.88);
+  --card-border: rgba(36, 97, 115, 0.22);
+  --glow-color: rgba(231, 127, 42, 0.12);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Glassmorphism panel */
+.glass-panel {
+  background: var(--card-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--card-border);
+}
+
+/* Hover glow effect */
+.hover-glow {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hover-glow:hover {
+  box-shadow: 0 0 30px var(--glow-color);
+  border-color: rgba(36, 104, 168, 0.35);
+  transform: translateY(-4px);
+}
+
+/* Hide default scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(36, 104, 168, 0.25);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(36, 104, 168, 0.5);
+}
+
+/* Animated gradient backgrounds */
+@keyframes pulseGlow {
+  0%, 100% {
+    transform: scale(1) translate(0px, 0px);
+    opacity: 0.4;
+  }
+  33% {
+    transform: scale(1.1) translate(30px, -50px);
+    opacity: 0.6;
+  }
+  66% {
+    transform: scale(0.9) translate(-20px, 20px);
+    opacity: 0.5;
+  }
+}
+
+.animate-pulse-glow-1 {
+  animation: pulseGlow 15s infinite alternate ease-in-out;
+}
+
+.animate-pulse-glow-2 {
+  animation: pulseGlow 18s infinite alternate-reverse ease-in-out;
+}
